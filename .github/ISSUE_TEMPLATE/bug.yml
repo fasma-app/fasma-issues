@@ -34,4 +34,4 @@ body:
     id: logs
     attributes:
       label: Logs or screenshots
-      description: Drag screenshots, logs or a small project file here. Do not post your license key.
+      description: Drag screenshots, logs or files (images, sprite sheets) here. Do not post your license key.

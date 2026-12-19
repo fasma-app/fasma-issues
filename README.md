@@ -1,7 +1,6 @@
 # Fasma issues
 
 This is the public issue tracker for [Fasma](https://fasma.app), the pixel art editor.
-The source code is not here, so pull requests are turned off.
 
 ## Before you file
 
@@ -15,7 +14,7 @@ The source code is not here, so pull requests are turned off.
 - Have an idea? [Suggest a feature](../../issues/new?template=feature.yml).
 
 Please fill in the whole template, and keep one problem per issue.
-Attach a screenshot or a small project file whenever it helps show the problem.
+Attach screenshots or files (images, sprite sheets) whenever they help show the problem.
 
 ## Not here
 
