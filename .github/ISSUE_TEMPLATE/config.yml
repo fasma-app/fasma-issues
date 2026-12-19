@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: License or payment question
+    url: https://fasma.app/support/
+    about: Lost keys, refunds and invoices are handled by email, not here.
+  - name: Documentation
+    url: https://fasma.app/docs/
+    about: Guides and answers to common questions.
